@@ -1,0 +1,33 @@
+# ReadBuddy v4.1 - Python Dependencies
+
+# Web Framework
+fastapi==0.109.0
+uvicorn==0.27.0
+
+# AI/ML Core
+transformers==4.37.0
+torch==2.1.2
+sentencepiece==0.1.99
+protobuf==4.25.2
+
+# Image Processing
+pillow==10.2.0
+
+# HTTP & Networking
+requests==2.31.0
+urllib3==2.1.0
+
+# Video Processing
+youtube-transcript-api==0.6.2
+
+# NEW: BLIP-2 Dependencies (for video frame analysis)
+# These will be automatically installed with transformers
+# but listing explicitly for clarity:
+# - accelerate (for model loading)
+# - bitsandbytes (optional, for 8-bit quantization)
+
+# Optional: For faster BLIP-2 inference
+accelerate==0.26.0
+
+# Note: BLIP-2 model will be downloaded on first use (~2.7GB)
+# If you get memory errors, the code will fall back to regular BLIP
